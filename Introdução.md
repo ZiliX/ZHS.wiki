@@ -1,3 +1,5 @@
+**Código:**
+
 #include<iostream>
 
 using namespace std;
@@ -6,7 +8,7 @@ int main(){
     int Life = 30, Attack = 10, Goldcoins = 10, LifeLimit = 30, Dodge = 3;
     int a = 0, b = 0, c = 0, d = 0;
     cout << "On the 18th birthday of the princess, a grand birthday banquet was held, but it also disturbed the Devil. When the princess made a wish to blow the candles, an angry Devil appeared, disrupted the banquet and took the princess away, everyone was terrified. The old king promised that whoever can defeat the Devil and bring the princess back, he will marry the princess to him and bestowed the title of the bravest knight." << endl;
-    cout << endl << "This is a game to save the princess, defeat the Devil, rescue the princess, and become the bravest knight. Good luck everyone!" << endl;
+    cout << "This is a game to save the princess, defeat the Devil, rescue the princess, and become the bravest knight. Good luck everyone!" << endl;
     
     for(int i=0; i<1; i--){
         cout << endl << "1. Purchase equipment and restore life." << endl;
@@ -17,8 +19,8 @@ int main(){
     }
 }
 
+**Este programa depois compilado e executado produziria o seguinte resultado:**
 
-Este programa depois compilado e executado produziria o seguinte resultado:
 On the 18th birthday of the princess, a grand birthday banquet was held, but it also disturbed the Devil. When the princess made a wish to blow the candles, an angry Devil appeared, disrupted the banquet and took the princess away, everyone was terrified. The old king promised that whoever can defeat the Devil and bring the princess back, he will marry the princess to him and bestowed the title of the bravest knight.
 
 This is a game to save the princess, defeat the Devil, rescue the princess, and become the bravest knight. Good luck everyone!
@@ -29,6 +31,7 @@ This is a game to save the princess, defeat the Devil, rescue the princess, and 
 4. Exit the game.
 Enter: 
 
+**Explicação:**
 
 - As linhas que começam pelo carácter cardinal (#) são directivas de pré-compilação. Estas não são linhas de código executável mas apenas indicações para o compilador. Neste caso #include <iostream> indica ao pré–processador do compilador que inclua os cabeçalhos existentes no ficheiro iostream relativos a funções utilizadas na entrada e saída de dados de um programa.
 - using namespace std serve para definir um "espaço de nomes", ou namespace, evita duplicidade com, por exemplo, outras implementações com nomes semelhantes.
