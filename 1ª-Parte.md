@@ -14,7 +14,13 @@
 
 **Este programa depois compilado e executado produziria o seguinte resultado:**
 
-
+_`Your information: (Life), (Attack), (Gold coins)`_
+_`1. Arms, gold coins >= 10`_
+_`2. Life, 10 gold coins to fill up`_
+_`3. Life limit, gold coins >= 40`_
+_`4. Dodge, gold coins >= 15`_
+_`0. Exit.`_
+_`Enter：`_
 
 **Explicação:**
 
@@ -58,7 +64,12 @@
 
 **Este programa depois compilado e executado produziria o seguinte resultado:**
 
-
+_`1. Stone sword —— 10 gold coins + 5`_
+_`2. Iron sword —— 50 gold coins + 25`_
+_`3. Golden sword —— 200 gold coins + 100`_
+_`4. Diamond sword —— 1000 gold coins + 500`_
+_`0. Exit.`_
+_`Enter：`_
 
 **Explicação:**
 
@@ -74,7 +85,15 @@
 
 **Este programa depois compilado e executado produziria o seguinte resultado:**
 
+_`Life = 30`_
 
+_`Your information: (Life), (Attack), (Gold coins)`_
+_`1. Arms, gold coins >= 10`_
+_`2. Life, 10 gold coins to fill up`_
+_`3. Life limit, gold coins >= 40`_
+_`4. Dodge, gold coins >= 15`_
+_`0. Exit.`_
+_`Enter：`_
 
 **Explicação:**
 
@@ -120,7 +139,12 @@
 
 **Este programa depois compilado e executado produziria o seguinte resultado:**
 
-
+_`1. Level 1 Life limit —— 40 gold coins + 10`_
+_`2. Level 2 Life limit —— 100 gold coins + 25`_
+_`3. Level 3 Life limit —— 400 gold coins + 100`_
+_`4. Level 4 Life limit —— 2000 gold coins + 500`_
+_`0. Exit.`_
+_`Enter：`_
 
 **Explicação:**
 
@@ -162,7 +186,12 @@
 
 **Este programa depois compilado e executado produziria o seguinte resultado:**
 
-
+_`1. Livel 1 Dodge —— 15 gold coins + 1`_
+_`2. Livel 2 Dodge —— 150 gold coins + 10`_
+_`3. Livel 3 Dodge ——300 gold coins + 20`_
+_`4. Livel 4 Dodge ——1500 gold coins + 100`_
+_`0. Exit.`_
+_`Enter: `_
 
 **Explicação:**
 
@@ -176,7 +205,11 @@
 
 **Este programa depois compilado e executado produziria o seguinte resultado:**
 
-
+_`1. Purchase equipment and restore life.`_
+_`2. Fighting monsters area.`_
+_`3. Personal information.`_
+_`4. Exit the game.`_
+_`Enter: `_
 
 **Explicação:**
 
@@ -190,7 +223,15 @@
 
 **Este programa depois compilado e executado produziria o seguinte resultado:**
 
+_`Not enough gold coins.`_
 
+_`Your information: (Life), (Attack), (Gold coins)`_
+_`1. Arms, gold coins >= 10`_
+_`2. Life, 10 gold coins to fill up`_
+_`3. Life limit, gold coins >= 40`_
+_`4. Dodge, gold coins >= 15`_
+_`0. Exit.`_
+_`Enter：`_
 
 **Explicação:**
 
