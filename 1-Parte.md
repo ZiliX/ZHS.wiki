@@ -9,6 +9,13 @@ if(a == 1){
     cout << "4. Dodge, gold coins >= 15" << endl;
     cout << "0. Exit." << endl << "Enetr：";
      cin >> b;
+  }
+}
+
+
+
+
+
     if(b == 1 && Goldcoins >= 10){     
       while(1){
         cout << endl << "1. Stone sword —— 10 gold coins + 5" << endl;
