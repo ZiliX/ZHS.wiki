@@ -26,10 +26,10 @@ _`Enter: `_
 
 - A primeira linha de código apresenta quanto a igual a 2, coloca no ecrã da nossa segunda opção: 2. Fighting monsters area.
 - while(1) significa "sempre entre no loop". Ou seja, toda vez que a condição for testada (no início, e sempre que um passo terminar) ela vai dar verdadeira e o loop vai continuar.
-- A segunda linha de código coloca no ecrã da nossa aplicação o texto "1. Low-level Monster —— Life 20, Attack 10, Gold coins 50" seguido do manipulador de saída de dados endl que coloca a nova linha e obriga o objecto cout a escrever no ecrã.
-- A terceira linha de código coloca no ecrã da nossa aplicação o texto "2. Intermediate Monster —— Life 100, Attack 25, Gold coins 100" seguido do manipulador de saída de dados endl que coloca a nova linha e obriga o objecto cout a escrever no ecrã.
-- A quarta linha de código coloca no ecrã da nossa aplicação o texto "3. Advanced Monster —— Life 400, Attack 100, Gold coins 200" seguido do manipulador de saída de dados endl que coloca a nova linha e obriga o objecto cout a escrever no ecrã.
-- A quinta linha de código coloca no ecrã da nossa aplicação o texto "4. Ultimate Monster —— Life 1000, Attack 500, Gold coins 500" seguido do manipulador de saída de dados endl que coloca a nova linha e obriga o objecto cout a escrever no ecrã.
+- A terceira linha de código coloca no ecrã da nossa aplicação o texto "1. Low-level Monster —— Life 20, Attack 10, Gold coins 50" seguido do manipulador de saída de dados endl que coloca a nova linha e obriga o objecto cout a escrever no ecrã.
+- A quarta linha de código coloca no ecrã da nossa aplicação o texto "2. Intermediate Monster —— Life 100, Attack 25, Gold coins 100" seguido do manipulador de saída de dados endl que coloca a nova linha e obriga o objecto cout a escrever no ecrã.
+- A quinta linha de código coloca no ecrã da nossa aplicação o texto "3. Advanced Monster —— Life 400, Attack 100, Gold coins 200" seguido do manipulador de saída de dados endl que coloca a nova linha e obriga o objecto cout a escrever no ecrã.
+- A sexta linha de código coloca no ecrã da nossa aplicação o texto "4. Ultimate Monster —— Life 1000, Attack 500, Gold coins 500" seguido do manipulador de saída de dados endl que coloca a nova linha e obriga o objecto cout a escrever no ecrã.
 - A sétima linha de código coloca no ecrã da nossa aplicação o texto "5. Devil —— Life 5000, Attack 1000, Gold coins 1000，and pass the game!" seguido do manipulador de saída de dados endl que coloca a nova linha e obriga o objecto cout a escrever no ecrã.
 - A oitava linha de código coloca no ecrã da nossa aplicação o texto "0. Exit." seguido do manipulador de saída de dados endl que coloca a nova linha e obriga o objecto cout a escrever no ecrã e seguido do texto "Enter: ".
 - A instrução cin fica aguardar que o utilizador digite (via teclado) o valor de número inteiro. O valor digitado é extraído para a variável b através do operador de extração >>.
@@ -39,7 +39,7 @@ _`Enter: `_
 `if(b == 1){`
   `int Life1 = 20, Attack1 = 10;`
   `int Dodge1 = Dodge;`
-  `cout << endl << "Low-level Monster —— Life 20, Attack 10, Gold coins 50" << endl << "Your attack power: " << Attack << " " << "Life: " << Life << endl << endl << "Start! You VS Low-level Monster" << endl;`
+  `cout << "Low-level Monster —— Life 20, Attack 10, Gold coins 50" << endl << "Your attack power: " << Attack << " " << "Life: " << Life << endl << "Start! You VS Low-level Monster" << endl;`
   `while(Life > 0){`
     `cout << endl << "1. Attack 2. Dodge (" << Dodge1 << ") can make monster life -5" << endl << "Enter: ";`
      `cin >> c;`
