@@ -8,7 +8,6 @@
   `cout << "Life limit：" << LifeLimit << endl;`
 `}`
 
-
 **Este programa depois compilado e executado produziria o seguinte resultado:**
 
 _`Your life: 30`_
