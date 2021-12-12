@@ -11,17 +11,17 @@
 
 **Este programa depois compilado e executado produziria o seguinte resultado:**
 
-`Your life: 30`
-`Your attack: 10`
-`Your gold coins：10`
-`Number of dodge：3`
-`Life limit：30`
+_`Your life: 30`_
+_`Your attack: 10`_
+_`Your gold coins：10`_
+_`Number of dodge：3`_
+_`Life limit：30`_
 
-`1. Purchase equipment and restore life.`
-`2. Fighting monsters area.`
-`3. Personal information.`
-`4. Exit the game.`
-`Enter: `
+_`1. Purchase equipment and restore life.`_
+_`2. Fighting monsters area.`_
+_`3. Personal information.`_
+_`4. Exit the game.`_
+_`Enter: `_
 
 **Explicação:**
 
