@@ -1,18 +1,20 @@
-else if(a == 4){
-  cout << "The game has quit." << endl;
-  system("pause");
-  return 0;
-}
+**Código:**
 
+`else if(a == 4){`
+  `cout << "The game has quit.";`
+  `system("pause");`
+  `return 0;`
+`}`
 
-Este programa depois compilado e executado produziria o seguinte resultado:
-The game has quit.
-sh: 1: pause: not found
+**Este programa depois compilado e executado produziria o seguinte resultado:**
 
+_`sh: 1: pause: not found`_
+_`The game has quit.`_
 
-...Program finished with exit code 0
-Press ENTER to exit console.
+_`...Program finished with exit code 0`_
+_`Press ENTER to exit console.`_
 
+**Explicação:**
 
 - A primeira linha de código apresenta quanto a igual a 4, coloca no ecrã da nossa quarta opção: 4. Exit the game.
 - A primeira linha de código coloca no ecrã da nossa aplicação o texto "The game has quit." seguido do manipulador de saída de dados endl que coloca a nova linha e obriga o objecto cout a escrever no ecrã.
