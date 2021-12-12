@@ -1,35 +1,35 @@
 **Código:**
 
-#include<iostream>
+`#include<iostream>`
 
-using namespace std;
+`using namespace std;`
 
-int main(){
-    int Life = 30, Attack = 10, Goldcoins = 10, LifeLimit = 30, Dodge = 3;
-    int a = 0, b = 0, c = 0, d = 0;
-    cout << "On the 18th birthday of the princess, a grand birthday banquet was held, but it also disturbed the Devil. When the princess made a wish to blow the candles, an angry Devil appeared, disrupted the banquet and took the princess away, everyone was terrified. The old king promised that whoever can defeat the Devil and bring the princess back, he will marry the princess to him and bestowed the title of the bravest knight." << endl;
-    cout << "This is a game to save the princess, defeat the Devil, rescue the princess, and become the bravest knight. Good luck everyone!" << endl;
+`int main(){`
+    `int Life = 30, Attack = 10, Goldcoins = 10, LifeLimit = 30, Dodge = 3;`
+    `int a = 0, b = 0, c = 0, d = 0;`
+    `cout << "On the 18th birthday of the princess, a grand birthday banquet was held, but it also disturbed the Devil. When the princess made a wish to blow the candles, an angry Devil appeared, disrupted the banquet and took the princess away, everyone was terrified. The old king promised that whoever can defeat the Devil and bring the princess back, he will marry the princess to him and bestowed the title of the bravest knight." << endl;`
+    `cout << "This is a game to save the princess, defeat the Devil, rescue the princess, and become the bravest knight. Good luck everyone!" << endl;`
     
-    for(int i=0; i<1; i--){
-        cout << endl << "1. Purchase equipment and restore life." << endl;
-        cout << "2. Fighting monsters area." << endl;
-        cout << "3. Personal information." << endl;
-        cout << "4. Exit the game." << endl << "Enter: ";
-         cin >> a;
-    }
-}
+    `for(int i=0; i<1; i--){`
+        `cout << endl << "1. Purchase equipment and restore life." << endl;`
+        `cout << "2. Fighting monsters area." << endl;`
+        `cout << "3. Personal information." << endl;`
+        `cout << "4. Exit the game." << endl << "Enter: ";`
+         `cin >> a;`
+    `}`
+`}`
 
 **Este programa depois compilado e executado produziria o seguinte resultado:**
 
-On the 18th birthday of the princess, a grand birthday banquet was held, but it also disturbed the Devil. When the princess made a wish to blow the candles, an angry Devil appeared, disrupted the banquet and took the princess away, everyone was terrified. The old king promised that whoever can defeat the Devil and bring the princess back, he will marry the princess to him and bestowed the title of the bravest knight.
+_`On the 18th birthday of the princess, a grand birthday banquet was held, but it also disturbed the Devil. When the princess made a wish to blow the candles, an angry Devil appeared, disrupted the banquet and took the princess away, everyone was terrified. The old king promised that whoever can defeat the Devil and bring the princess back, he will marry the princess to him and bestowed the title of the bravest knight.`_
 
-This is a game to save the princess, defeat the Devil, rescue the princess, and become the bravest knight. Good luck everyone!
+_`This is a game to save the princess, defeat the Devil, rescue the princess, and become the bravest knight. Good luck everyone!`_
 
-1. Purchase equipment and restore life.
-2. Fighting monsters area.
-3. Personal information.
-4. Exit the game.
-Enter: 
+_`1. Purchase equipment and restore life.`_
+_`2. Fighting monsters area.`_
+_`3. Personal information.`_
+_`4. Exit the game.`_
+_`Enter: `_
 
 **Explicação:**
 
