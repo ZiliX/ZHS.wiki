@@ -1,25 +1,29 @@
-else if(a == 3){
-  cout << "Your life: " << Life << endl;
-  cout << "Your attack: " << Attack << endl;
-  cout << "Your gold coins：" << Goldcoins << endl;
-  cout << "Number of dodge：" << Dodge << endl;
-  cout << "Life limit：" << LifeLimit << endl;
-}
+**Código:**
+
+`else if(a == 3){`
+  `cout << "Your life: " << Life << endl;`
+  `cout << "Your attack: " << Attack << endl;`
+  `cout << "Your gold coins：" << Goldcoins << endl;`
+  `cout << "Number of dodge：" << Dodge << endl;`
+  `cout << "Life limit：" << LifeLimit << endl;`
+`}`
 
 
-Este programa depois compilado e executado produziria o seguinte resultado:
-Your life: 30
-Your attack: 10
-Your gold coins：10
-Number of dodge：3
-Life limit：30
+**Este programa depois compilado e executado produziria o seguinte resultado:**
 
-1. Purchase equipment and restore life.
-2. Fighting monsters area.
-3. Personal information.
-4. Exit the game.
-Enter: 
+`Your life: 30`
+`Your attack: 10`
+`Your gold coins：10`
+`Number of dodge：3`
+`Life limit：30`
 
+`1. Purchase equipment and restore life.`
+`2. Fighting monsters area.`
+`3. Personal information.`
+`4. Exit the game.`
+`Enter: `
+
+**Explicação:**
 
 - A primeira linha de código apresenta quanto a igual a 3, coloca no ecrã da nossa terceira opção: 3. Personal information.
 - A segunda linha de código coloca no ecrã da nossa aplicação o texto "Your life: " concatenado com o conteúdo da variável Life seguido do manipulador de saída de dados endl que coloca o caracter ’\n’ (nova linha) e obriga o objecto cout a escrever no ecrã.
