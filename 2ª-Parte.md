@@ -86,14 +86,14 @@ _`Enter: `_
 
 **Explicação:**
 
-⁃ A primeira linha de código apresenta quanto b igual a 1, coloca no ecrã da nossa primeira opção: 1. Low-level Monster —— Life 20, Attack 10, Gold coins 50.
-⁃ int Life1 = 20 é a definição de uma variável "Life1" do Low-level Monster com o valor inicial igual a 20 e Attack1 é a definição de uma variável "Attack1" do Low-level Monster com o valor inicial igual a 10 
-⁃ int Dodge1 = Dodge é a definição de uma variável "Dodge1" do Low-level Monster com o valor inicial igual a Dodge.
+- A primeira linha de código apresenta quanto b igual a 1, coloca no ecrã da nossa primeira opção: 1. Low-level Monster —— Life 20, Attack 10, Gold coins 50.
+- int Life1 = 20 é a definição de uma variável "Life1" do Low-level Monster com o valor inicial igual a 20 e Attack1 é a definição de uma variável "Attack1" do Low-level Monster com o valor inicial igual a 10 
+- int Dodge1 = Dodge é a definição de uma variável "Dodge1" do Low-level Monster com o valor inicial igual a Dodge.
 - A quarta linha de código coloca no ecrã o texto "Low-level Monster —— Life 20, Attack 10, Gold coins 50" seguido do manipulador de saída de dados endl, seguido do texto "Your attack power: " concatenado com o conteúdo da variável Attack, seguido do texto "Life: " concatenado com o conteúdo da variável Life seguido do manipulador de saída de dados endl, seguido do texto "Start! You VS Low-level Monster" e seguido do manipulador de saída de dados endl.
-⁃ while() significa "sempre entre no loop". Ou seja, toda vez que a condição for testada, Life maior que 0 (no início, e sempre que um passo terminar), ela vai dar verdadeira e o loop vai continuar.
+- while() significa "sempre entre no loop". Ou seja, toda vez que a condição for testada, Life maior que 0 (no início, e sempre que um passo terminar), ela vai dar verdadeira e o loop vai continuar.
 - A sexta linha de código coloca no ecrã o texto "1. Attack 2. Dodge (" << Dodge1 << ") can make monster life -5", seguido do manipulador de saída de dados endl e seguido do texto "Enter: ".
 - A instrução cin fica aguardar que o utilizador digite (via teclado) o valor de número inteiro. O valor digitado para a variável c através do operador de extração >>.
--  Quanto c igual a 1, subtrai o valor de Attack1 do valor de Life, subtrai o valor de Attack do valor de Life1, coloca no ecrã o texto "Your life：" concatenado com o conteúdo da variável Life seguido do manipulador de saída de dados endl e coloca no ecrã o texto "Monster life: " concatenado com o conteúdo da variável Life1 seguido do manipulador de saída de dados endl.
+- Quanto c igual a 1, subtrai o valor de Attack1 do valor de Life, subtrai o valor de Attack do valor de Life1, coloca no ecrã o texto "Your life：" concatenado com o conteúdo da variável Life seguido do manipulador de saída de dados endl e coloca no ecrã o texto "Monster life: " concatenado com o conteúdo da variável Life1 seguido do manipulador de saída de dados endl.
 - Quanto c igual a 2 e o valor de Dodge 1 maior do que 0, coloca no ecrã o texto "Dodge success." seguido do manipulador de saída de dados endl. Dodge1 decremento, subtrai 5 valor do valor de Life1 e coloca no ecrã o texto "Monster life: " concatenado com o conteúdo da variável Life1 mais 5 seguido do texto " - 5 = " concatenado com o conteúdo da variável Life1 e seguido do manipulador de saída de dados endl.
 - Quanto c igual a 2 e o valor de Dodge 1 igual a 0, coloca no ecrã o texto "Dodge failure. Being attacked" seguido do manipulador de saída de dados endl. Subtrai o valor de Attack1 do valor de Life e coloca no ecrã o texto "Your life：" concatenado com o conteúdo da variável Life e seguido do manipulador de saída de dados endl e coloca o texto "Monster life: " concatenado com o conteúdo da variável Life1 e seguido do manipulador de saída de dados endl.
 - Caso a condição for falsa, coloca no ecrã o texto "There is no such option." seguido do manipulador de saída de dados endl.
