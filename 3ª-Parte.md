@@ -19,8 +19,8 @@ _`Life limit：30`_
 **Explicação:**
 
 - A primeira linha de código apresenta quanto a igual a 3, coloca no ecrã da nossa terceira opção: 3. Personal information.
-- A segunda linha de código coloca no ecrã o texto "Your life: " concatenado com o conteúdo da variável Life seguido do manipulador de saída de dados endl que coloca a nova linha e obriga o objeto cout a escrever no ecrã.
-- A terceira linha de código coloca no ecrã o texto "Your attack: " concatenado com o conteúdo da variável Attack seguido do manipulador de saída de dados endl que coloca a nova linha e obriga o objeto cout a escrever no ecrã.
-- A quarta linha de código coloca no ecrã o texto "Your gold coins：" concatenado com o conteúdo da variável Goldcoins seguido do manipulador de saída de dados endl que coloca a nova linha e obriga o objeto cout a escrever no ecrã.
-- A quinta linha de código coloca no ecrã o texto "Number of dodge：" concatenado com o conteúdo da variável Dodge seguido do manipulador de saída de dados endl que coloca a nova linha e obriga o objeto cout a escrever no ecrã.
-- A sexta linha de código coloca no ecrã o texto "Life limit：" concatenado com o conteúdo da variável LifeLimit seguido do manipulador de saída de dados endl que coloca o caracter a nova linha e obriga o objeto cout a escrever no ecrã.
+- A segunda linha de código coloca no ecrã o texto "Your life: " concatenado com o conteúdo da variável Life seguido do manipulador de saída de dados endl.
+- A terceira linha de código coloca no ecrã o texto "Your attack: " concatenado com o conteúdo da variável Attack seguido do manipulador de saída de dados endl.
+- A quarta linha de código coloca no ecrã o texto "Your gold coins：" concatenado com o conteúdo da variável Goldcoins seguido do manipulador de saída de dados endl.
+- A quinta linha de código coloca no ecrã o texto "Number of dodge：" concatenado com o conteúdo da variável Dodge seguido do manipulador de saída de dados endl.
+- A sexta linha de código coloca no ecrã o texto "Life limit：" concatenado com o conteúdo da variável LifeLimit seguido do manipulador de saída de dados endl.
