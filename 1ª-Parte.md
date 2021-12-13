@@ -12,7 +12,7 @@
   `}`
 `}`
 
-**Este programa depois compilado e executado produziria o seguinte resultado:**
+**Resultado:**
 
 _`Your information: (Life), (Attack), (Gold coins)`_
 _`1. Arms, gold coins >= 10`_
@@ -70,7 +70,7 @@ _`Enter：`_
   `} `
 `}`
 
-**Este programa depois compilado e executado produziria o seguinte resultado:**
+**Resultado:**
 
 _`1. Stone sword —— 10 gold coins + 5`_
 _`2. Iron sword —— 50 gold coins + 25`_
@@ -105,7 +105,7 @@ _`Enter：`_
   `cout << "Life = " << LifeLimit << endl;`
 `}`
 
-**Este programa depois compilado e executado produziria o seguinte resultado:**
+**Resultado:**
 
 _`Life = 30`_
 
@@ -154,7 +154,7 @@ _`Life = 30`_
   `}`
 `}`
 
-**Este programa depois compilado e executado produziria o seguinte resultado:**
+**Resultado:**
 
 _`1. Level 1 Life limit —— 40 gold coins + 10`_
 _`2. Level 2 Life limit —— 100 gold coins + 25`_
@@ -217,7 +217,7 @@ _`Enter：`_
   `}`
 `}`
 
-**Este programa depois compilado e executado produziria o seguinte resultado:**
+**Resultado:**
 
 _`1. Level 1 Dodge —— 15 gold coins + 1`_
 _`2. Level 2 Dodge —— 150 gold coins + 10`_
@@ -250,7 +250,7 @@ _`Enter: `_
   `break;`
 `}`
 
-**Este programa depois compilado e executado produziria o seguinte resultado:**
+**Resultado:**
 
 _`1. Purchase equipment and restore life.`_
 _`2. Fighting monsters area.`_
@@ -268,7 +268,7 @@ _`Enter: `_
   `cout << "Not enough gold coins." << endl;`
 `}`
 
-**Este programa depois compilado e executado produziria o seguinte resultado:**
+**Resultado:**
 
 _`Not enough gold coins.`_
 
