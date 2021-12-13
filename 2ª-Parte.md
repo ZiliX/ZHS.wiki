@@ -6,7 +6,7 @@
     `cout << "2. Intermediate Monster —— Life 100, Attack 25, Gold coins 100" << endl;`
     `cout << "3. Advanced Monster —— Life 400, Attack 100, Gold coins 200" << endl;`
     `cout << "4. Ultimate Monster —— Life 1000, Attack 500, Gold coins 500" << endl;`
-    `cout << "5. Devil —— Life 5000, Attack 1000, Gold coins 1000，and pass the game!" << endl;`
+    `cout << "5. Devil —— Life 5000, Attack 1000, Gold coins 1000, and pass the game!" << endl;`
     `cout << "0. Exit." << endl << "Enter: ";`
      `cin >> b;`
   `}`
@@ -41,12 +41,12 @@ _`Enter: `_
   `int Dodge1 = Dodge;`
   `cout << "Low-level Monster —— Life 20, Attack 10, Gold coins 50" << endl << "Your attack power: " << Attack << " " << "Life: " << Life << endl << "Start! You VS Low-level Monster" << endl;`
   `while(Life > 0){`
-    `cout << endl << "1. Attack 2. Dodge (" << Dodge1 << ") can make monster life -5" << endl << "Enter: ";`
+    `cout << "1. Attack 2. Dodge (" << Dodge1 << ") can make monster life -5" << endl << "Enter: ";`
      `cin >> c;`
     `if(c == 1){`
       `Life -= Attack1;`
       `Life1 -= Attack;`
-      `cout << endl << "Your life：" << Life << endl;`
+      `cout << "Your life：" << Life << endl;`
       `cout << "Monster life: "<< Life1 << endl;`
     `}else if(c == 2){`
       `if(Dodge1 > 0){`
@@ -57,7 +57,7 @@ _`Enter: `_
       `}else if(Dodge1 == 0){`
         `cout << "Dodge failure. Being attacked" << endl;`
         `Life -= Attack1;`
-        `cout << endl << "Your life：" << Life << endl;`
+        `cout << "Your life：" << Life << endl;`
         `cout << "Monster life: " << Life1 << endl;`
       `}`
     `}else{`
@@ -80,9 +80,7 @@ _`Enter: `_
 
 _`Low-level Monster —— Life 20, Attack 10, Gold coins 50`_
 _`Your attack power: 10 Life: 30`_
-
 _`Start! You VS Low-level Monster`_
-
 _`1. Attack 2. Dodge (3) can make monster life -5`_
 _`Enter: `_
 
@@ -95,14 +93,14 @@ _`Enter: `_
 `else if(b == 2){`
   `int Life1 = 100, Attack1 = 25;`
   `int Dodge1 = Dodge;`
-  `cout << endl << "Intermediate Monster —— Life 100, Attack 25, Gold coins 100" << endl << "Your attack power: " << Attack << " " << "Life: " << Life << endl << endl << "Start! You VS Intermediate Monster" << endl;`
+  `cout << "Intermediate Monster —— Life 100, Attack 25, Gold coins 100" << endl << "Your attack power: " << Attack << " " << "Life: " << Life << endl << "Start! You VS Intermediate Monster" << endl;`
   `while( Life1 > 0){`
-    `cout << endl << "1. Attack 2. Dodge (" << Dodge1 << ") can make monster life -5" << endl << "Enter: ";`
+    `cout << "1. Attack 2. Dodge (" << Dodge1 << ") can make monster life -5" << endl << "Enter: ";`
      `cin >> c;`
     `if(c == 1){`
       `Life -= Attack1;`
       `Life1 -= Attack;`
-      `cout << endl << "Your life: " << Life << endl;`
+      `cout << "Your life: " << Life << endl;`
       `cout << "Monster life: " << Life1 << endl;`
     `}else if(c == 2){`
       `if(Dodge > 0){`
@@ -113,7 +111,7 @@ _`Enter: `_
       `}else if(Dodge == 0){`
         `cout << "Dodge failure. Being attacked" << endl;`
         `Life -= Attack1;`
-        `cout << endl << "Your life: " << Life << endl;`
+        `cout << "Your life: " << Life << endl;`
         `cout << "Monster life: " << Life1 << endl;`
       `}`
     `}else{`
@@ -136,9 +134,7 @@ _`Enter: `_
 
 _`Intermediate Monster —— Life 100, Attack 25, Gold coins 100`_
 _`Your attack power: 10 Life: 30`_
-
 _`Start! You VS Intermediate Monster`_
-
 _`1. Attack 2. Dodge (3) can make monster life -5`_
 _`Enter: `_
 
@@ -151,15 +147,15 @@ _`Enter: `_
 `else if(b == 3){`
   `int Life1 = 400, Attack1 = 100;`
   `int Dodge1 = Dodge;`
-  `cout << endl << "Advanced Monster —— Life 400, Attack 10 , Gold coins 200" << endl << "Your attack power: " << Attack << " " << "Life: " << Life << endl << endl << "Start! You VS Advanced Monster" << endl;`
+  `cout << "Advanced Monster —— Life 400, Attack 10, Gold coins 200" << endl << "Your attack power: " << Attack << " " << "Life: " << Life << endl << "Start! You VS Advanced Monster" << endl;`
   `while(Life > 0){`
-    `cout << endl << "1. Attack 2. Dodge (" << Dodge1 << ") can make monster life -5" << endl << "Enter: ";`
+    `cout << "1. Attack 2. Dodge (" << Dodge1 << ") can make monster life -5" << endl << "Enter: ";`
      `cin >> c;`
     `if(c == 1){`
       `Life -= Attack1;`
       `Life1 -= Attack;`
-      `cout << endl << "Your life：" << Life << endl;`
-      `cout << "Monster life: "<< Life1 << endl;      `
+      `cout << "Your life：" << Life << endl;`
+      `cout << "Monster life: "<< Life1 << endl;`
     `}else if(c == 2){`
       `if(Dodge1 > 0){`
         `cout << "Dodge success." << endl;`
@@ -169,15 +165,15 @@ _`Enter: `_
       `}else if(Dodge1 == 0){`
         `cout << "Dodge failure. Being attacked" << endl;`
         `Life -= Attack1;`
-        `cout << endl << "Your life：" << Life << endl;`
+        `cout << "Your life：" << Life << endl;`
         `cout << "Monster life: " << Life1 << endl;`
       `}`
     `}else{`
-      `cout << "There is no such option." << endl;`
+       `cout << "There is no such option." << endl;`
     `}if(Life <= 0){`
       `cout << "You are dead." << endl;`
       `system("pause");`
-      `return 0;`
+      `return 0;                `
     `}else if(Life1 <= 0){`
       `cout << "Monster is dead." << endl;`
       `Goldcoins += 200;`
@@ -192,9 +188,7 @@ _`Enter: `_
 
 _`Advanced Monster —— Life 400, Attack 10, Gold coins 200`_
 _`Your attack power: 10 Life: 30`_
-
 _`Start! You VS Advanced Monster`_
-
 _`1. Attack 2. Dodge (3) can make monster life -5`_
 _`Enter: `_
 
@@ -207,14 +201,14 @@ _`Enter: `_
 `else if(b == 4){`
   `int Life1 = 1000, Attack1 =500;`
   `int Dodge1 = Dodge;`
-  `cout << endl << "Ultimate Monster —— Life 1000, Attack 500, Gold coins 500" << endl << "Your attack power: " << Attack << " " << "Life: "<< Life << endl << endl << "Start! You VS Ultimate Monster" << endl;`
+  `cout << "Ultimate Monster —— Life 1000, Attack 500, Gold coins 500" << endl << "Your attack power: " << Attack << " " << "Life: "<< Life << endl << "Start! You VS Ultimate Monster" << endl;`
   `while(Life1 > 0){`
-    `cout << endl << "1. Attack 2. Dodge (" << Dodge1 << ") can make monster life -5" << endl << "Enter: ";`
+    `cout << "1. Attack 2. Dodge (" << Dodge1 << ") can make monster life -5" << endl << "Enter: ";`
      `cin >> c;`
     `if(c == 1){`
       `Life -= Attack1;`
       `Life1 -= Attack;`
-      `cout << endl << "Your life: " << Life << endl;`
+      `cout << "Your life: " << Life << endl;`
       `cout << "Monster life: " << Life1 << endl;`
     `}else if(c == 2){`
       `if(Dodge > 0){`
@@ -225,9 +219,9 @@ _`Enter: `_
       `}else if(Dodge == 0){`
         `cout << "Dodge failure. Being attacked" << endl;`
         `Life -= Attack1;`
-        `cout << endl <<  "Your life: " << Life << endl;`
+        `cout <<  "Your life: " << Life << endl;`
         `cout << "Monster life: " << Life1 << endl;`
-      `}`
+      `}                  `
     `}else{`
       `cout << "There is no such option." << endl;`
     `}if(Life <= 0){`
@@ -248,11 +242,9 @@ _`Enter: `_
 
 _`Ultimate Monster —— Life 1000, Attack 500, Gold coins 500`_
 _`Your attack power: 10 Life: 30`_
-
 _`Start! You VS Ultimate Monster`_
-
 _`1. Attack 2. Dodge (3) can make monster life -5`_
-_`Enter:`_ 
+_`Enter: `_
 
 **Explicação:**
 
@@ -263,14 +255,14 @@ _`Enter:`_
 `else if(b == 5){`
   `int Life1 = 5000, Attack1 = 1000;`
   `int Dodge1 = Dodge;`
-`cout << endl << "Devil —— Life 5000, Attack 1000, Gold coins 1000，and pass the game!" << endl << "Your Attack: " << Attack << " " << "Life: " << Life << endl << endl << "Start! You VS Devil" << endl;`
+  `cout << "Devil —— Life 5000, Attack 1000, Gold coins 1000，and pass the game!" << endl << "Your Attack: " << Attack << " " << "Life: " << Life << endl << "Start! You VS Devil" << endl;`
   `while(Life1 > 0){`
-    `cout << endl << "1. Attack 2. Dodge (" << Dodge1 << ") can make Devil life -5" << endl << "Enter: ";`
+    `cout << "1. Attack 2. Dodge (" << Dodge1 << ") can make Devil life -5" << endl << "Enter: ";`
      `cin >> c;`
     `if(c == 1){`
       `Life -= Attack1;`
       `Life1 -= Attack;`
-      `cout << endl << "Your life: " << Life << endl;`
+      `cout << "Your life: " << Life << endl;`
       `cout << "Devil life: " << Life1 << endl;`
     `}else if(c == 2){`
       `if(Dodge > 0){`
@@ -281,9 +273,9 @@ _`Enter:`_
       `}else if(Dodge==0){`
         `cout << "Dodge failure. Being attacked!" << endl;`
         `Life -= Attack1;`
-        `cout << endl << "Your life: " << Life << endl;`
+        `cout << "Your life: " << Life << endl;`
         `cout << "Devil life: " << Life1 << endl;`
-      `}                 `
+      `}`
     `}else{`
       `cout << "There is no such option." << endl;`
     `}if(Life <= 0){`
@@ -297,16 +289,14 @@ _`Enter:`_
       `system("pause");`
       `return 0;`
     `}`
-  `}`
+  `} `
 `}`
 
 **Este programa depois compilado e executado produziria o seguinte resultado:**
 
 _`Devil —— Life 5000, Attack 1000, Gold coins 1000，and pass the game!`_
 _`Your Attack: 10 Life: 30`_
-
 _`Start! You VS Devil`_
-
 _`1. Attack 2. Dodge (3) can make Devil life -5`_
 _`Enter: `_
 
