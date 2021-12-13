@@ -19,7 +19,7 @@
     `}`
 `}`
 
-**Este programa depois compilado e executado produziria o seguinte resultado:**
+**Resultado:**
 
 _`On the 18th birthday of the princess, a grand birthday banquet was held, but it also disturbed the Devil. When the princess made a wish to blow the candles, an angry Devil appeared, disrupted the banquet and took the princess away, everyone was terrified. The old king promised that whoever can defeat the Devil and bring the princess back, he will marry the princess to him and bestowed the title of the bravest knight.`_
 
