@@ -12,7 +12,7 @@
   `}`
 `}`
 
-**Este programa depois compilado e executado produziria o seguinte resultado:**
+**Resultado:**
 
 _`1. Low-level Monster —— Life 20, Attack 10, Gold coins 50`_
 _`2. Intermediate Monster —— Life 100, Attack 25, Gold coins 100`_
@@ -76,7 +76,7 @@ _`Enter: `_
   `}`
 `}`
 
-**Este programa depois compilado e executado produziria o seguinte resultado:**
+**Resultado:**
 
 _`Low-level Monster —— Life 20, Attack 10, Gold coins 50`_
 _`Your attack power: 10 Life: 30`_
@@ -130,7 +130,7 @@ _`Enter: `_
   `}`
 `}`
 
-**Este programa depois compilado e executado produziria o seguinte resultado:**
+**Resultado:**
 
 _`Intermediate Monster —— Life 100, Attack 25, Gold coins 100`_
 _`Your attack power: 10 Life: 30`_
@@ -184,7 +184,7 @@ _`Enter: `_
   `}`
 `}`
 
-**Este programa depois compilado e executado produziria o seguinte resultado:**
+**Resultado:**
 
 _`Advanced Monster —— Life 400, Attack 10, Gold coins 200`_
 _`Your attack power: 10 Life: 30`_
@@ -238,7 +238,7 @@ _`Enter: `_
   `}`
 `}`
 
-**Este programa depois compilado e executado produziria o seguinte resultado:**
+**Resultado:**
 
 _`Ultimate Monster —— Life 1000, Attack 500, Gold coins 500`_
 _`Your attack power: 10 Life: 30`_
@@ -292,7 +292,7 @@ _`Enter: `_
   `} `
 `}`
 
-**Este programa depois compilado e executado produziria o seguinte resultado:**
+**Resultado:**
 
 _`Devil —— Life 5000, Attack 1000, Gold coins 1000，and pass the game!`_
 _`Your Attack: 10 Life: 30`_
@@ -310,7 +310,7 @@ _`Enter: `_
   `break;`
 `}`
 
-**Este programa depois compilado e executado produziria o seguinte resultado:**
+**Resultado:**
 
 _`1. Purchase equipment and restore life.`_
 _`2. Fighting monsters area.`_
