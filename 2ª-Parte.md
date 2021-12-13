@@ -99,6 +99,7 @@ _`Enter: `_
 - Caso a condição for falsa, coloca no ecrã o texto "There is no such option." seguido do manipulador de saída de dados endl.
 - Quanto Life menor ou igual a 0, coloca no ecrã o texto "You are dead." seguido do manipulador de saída de dados endl.
 - Quanto Life1 menor ou igual a 0, coloca no ecrã o texto "Monster is dead." seguido do manipulador de saída de dados endl. Soma 50 valor do valor de Goldcoins e coloca no ecrã o texto "Congratulations on getting 50 gold coins." seguido do manipulador de saída de dados endl.
+- A instrução break permite sair de um ciclo mesmo que a condição ainda seja verdadeira. Quanto c menor ou igual a 0, o que significa que o ciclo vai terminar, vai escrever uma mensagem no ecrã e executar a instrução break.
 - A função system() chama o console do sistema operacional e executa um comando neste aplicativo. No caso está chamando o comando pause do sistema operacional que fará o console ficar esperando por uma tecla e consequentemente sua aplicação esperará por isso também.
 - A instrução return provoca o fim da execução da função main e (devolve) retorna o que está a seguir, neste caso o zero (0).
 
@@ -167,6 +168,7 @@ _`Enter: `_
 - Caso a condição for falsa, coloca no ecrã o texto "There is no such option." seguido do manipulador de saída de dados endl.
 - Quanto Life menor ou igual a 0, coloca no ecrã o texto "You are dead." seguido do manipulador de saída de dados endl.
 - Quanto Life1 menor ou igual a 0, coloca no ecrã o texto "Monster is dead." seguido do manipulador de saída de dados endl. Soma 100 valor do valor de Goldcoins e coloca no ecrã o texto "Congratulations on getting 100 gold coins." seguido do manipulador de saída de dados endl.
+- A instrução break permite sair de um ciclo mesmo que a condição ainda seja verdadeira. Quanto c menor ou igual a 0, o que significa que o ciclo vai terminar, vai escrever uma mensagem no ecrã e executar a instrução break.
 - A função system() chama o console do sistema operacional e executa um comando neste aplicativo. No caso está chamando o comando pause do sistema operacional que fará o console ficar esperando por uma tecla e consequentemente sua aplicação esperará por isso também.
 - A instrução return provoca o fim da execução da função main e (devolve) retorna o que está a seguir, neste caso o zero (0). 
 
@@ -235,6 +237,7 @@ _`Enter: `_
 - Caso a condição for falsa, coloca no ecrã o texto "There is no such option." seguido do manipulador de saída de dados endl.
 - Quanto Life menor ou igual a 0, coloca no ecrã o texto "You are dead." seguido do manipulador de saída de dados endl.
 - Quanto Life1 menor ou igual a 0, coloca no ecrã o texto "Monster is dead." seguido do manipulador de saída de dados endl. Soma 200 valor do valor de Goldcoins e coloca no ecrã o texto "Congratulations on getting 200 gold coins." seguido do manipulador de saída de dados endl.
+- A instrução break permite sair de um ciclo mesmo que a condição ainda seja verdadeira. Quanto c menor ou igual a 0, o que significa que o ciclo vai terminar, vai escrever uma mensagem no ecrã e executar a instrução break.
 - A função system() chama o console do sistema operacional e executa um comando neste aplicativo. No caso está chamando o comando pause do sistema operacional que fará o console ficar esperando por uma tecla e consequentemente sua aplicação esperará por isso também.
 - A instrução return provoca o fim da execução da função main e (devolve) retorna o que está a seguir, neste caso o zero (0).
 
@@ -303,6 +306,7 @@ _`Enter: `_
 - Caso a condição for falsa, coloca no ecrã o texto "There is no such option." seguido do manipulador de saída de dados endl.
 - Quanto Life menor ou igual a 0, coloca no ecrã o texto "You are dead." seguido do manipulador de saída de dados endl.
 - Quanto Life1 menor ou igual a 0, coloca no ecrã o texto "Monster is dead." seguido do manipulador de saída de dados endl. Soma 500 valor do valor de Goldcoins e coloca no ecrã o texto "Congratulations on getting 500 gold coins." seguido do manipulador de saída de dados endl.
+- A instrução break permite sair de um ciclo mesmo que a condição ainda seja verdadeira. Quanto c menor ou igual a 0, o que significa que o ciclo vai terminar, vai escrever uma mensagem no ecrã e executar a instrução break.
 - A função system() chama o console do sistema operacional e executa um comando neste aplicativo. No caso está chamando o comando pause do sistema operacional que fará o console ficar esperando por uma tecla e consequentemente sua aplicação esperará por isso também.
 - A instrução return provoca o fim da execução da função main e (devolve) retorna o que está a seguir, neste caso o zero (0).
 
@@ -390,4 +394,4 @@ _`Enter: `_
 
 **Explicação:**
 
-- 
+- A instrução break permite sair de um ciclo mesmo que a condição ainda seja verdadeira. Quanto b igual a 0, o que significa que o ciclo vai terminar, vai escrever uma mensagem no ecrã e executar a instrução break.
