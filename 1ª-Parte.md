@@ -24,7 +24,15 @@ _`Enter：`_
 
 **Explicação:**
 
-- 
+- A primeira linha de código apresenta quanto a igual a 1, coloca no ecrã da nossa primeira opção: 1. Purchase equipment and restore life.
+- while(1) significa "sempre entre no loop". Ou seja, toda vez que a condição for testada (no início, e sempre que um passo terminar) ela vai dar verdadeira e o loop vai continuar.
+- A terceira linha de código coloca no ecrã da nossa aplicação o texto "Your information: (Life), (Attack), (Gold coins)" seguido do manipulador de saída de dados endl que coloca a nova linha e obriga o objeto cout a escrever no ecrã.
+- A quarta linha de código coloca no ecrã da nossa aplicação o texto "1. Arms, gold coins >= 10" seguido do manipulador de saída de dados endl que coloca a nova linha e obriga o objeto cout a escrever no ecrã.
+- A quinta linha de código coloca no ecrã da nossa aplicação o texto "2. Life, 10 gold coins to fill up" seguido do manipulador de saída de dados endl que coloca a nova linha e obriga o objeto cout a escrever no ecrã.
+- A sexta linha de código coloca no ecrã da nossa aplicação o texto "3. Life limit, gold coins >= 40" seguido do manipulador de saída de dados endl que coloca a nova linha e obriga o objeto cout a escrever no ecrã.
+- A sétima linha de código coloca no ecrã da nossa aplicação o texto "4. Dodge, gold coins >= 15" seguido do manipulador de saída de dados endl que coloca a nova linha e obriga o objeto cout a escrever no ecrã.
+- A oitava linha de código coloca no ecrã da nossa aplicação o texto "0. Exit." seguido do manipulador de saída de dados endl que coloca a nova linha e obriga o objeto cout a escrever no ecrã e seguido do texto "Enter：".
+- A instrução cin fica aguardar que o utilizador digite (via teclado) o valor de número inteiro. O valor digitado é extraído para a variável b através do operador de extração >>.
 
 **Código:**
 
@@ -73,7 +81,21 @@ _`Enter：`_
 
 **Explicação:**
 
-- 
+- A primeira linha de código apresenta quanto b igual a 1 e Goldcoins maior ou igual, coloca no ecrã da nossa primeira opção: 1. Arms, gold coins >= 10.
+- while(1) significa "sempre entre no loop". Ou seja, toda vez que a condição for testada (no início, e sempre que um passo terminar) ela vai dar verdadeira e o loop vai continuar.
+- A terceira linha de código coloca no ecrã da nossa aplicação o texto "1. Stone sword —— 10 gold coins + 5" seguido do manipulador de saída de dados endl que coloca a nova linha e obriga o objeto cout a escrever no ecrã.
+- A quarta linha de código coloca no ecrã da nossa aplicação o texto "2. Iron sword —— 50 gold coins + 25" seguido do manipulador de saída de dados endl que coloca a nova linha e obriga o objeto cout a escrever no ecrã.
+- A quinta linha de código coloca no ecrã da nossa aplicação o texto "3. Golden sword —— 200 gold coins + 100" seguido do manipulador de saída de dados endl que coloca a nova linha e obriga o objeto cout a escrever no ecrã.
+- A sexta linha de código coloca no ecrã da nossa aplicação o texto "4. Diamond sword —— 1000 gold coins + 500" seguido do manipulador de saída de dados endl que coloca a nova linha e obriga o objeto cout a escrever no ecrã.
+- A sétima linha de código coloca no ecrã da nossa aplicação o texto "0. Exit." seguido do manipulador de saída de dados endl que coloca a nova linha e obriga o objeto cout a escrever no ecrã e seguido do texto "Enter：".
+- A instrução cin fica aguardar que o utilizador digite (via teclado) o valor de número inteiro. O valor digitado é extraído para a variável c através do operador de extração >>.
+- Quanto c igual a 1 e Goldcoins maior ou igual a 10, soma 5 valor do valor de Attack, subtrai 10 valor do valor de Goldcoins e coloca no ecrã o texto "Attack: " concatenado com o conteúdo da variável Attack menos 5 seguido texto " + 5 = " concatenado com o conteúdo da variável Attack e seguido do manipulador de saída de dados endl que coloca a nova linha e obriga o objeto cout a escrever no ecrã.
+- Quanto c igual a 2 e Goldcoins maior ou igual a 50, soma 25 valor do valor de Attack, subtrai 50 valor do valor de Goldcoins e coloca no ecrã o texto "Attack: " concatenado com o conteúdo da variável Attack menos 25 seguido texto " + 25 = " concatenado com o conteúdo da variável Attack e seguido do manipulador de saída de dados endl que coloca a nova linha e obriga o objeto cout a escrever no ecrã.
+- Quanto c igual a 3 e Goldcoins maior ou igual a 200, soma 100 valor do valor de Attack, subtrai 200 valor do valor de Goldcoins e coloca no ecrã o texto "Attack: " concatenado com o conteúdo da variável Attack menos 100 seguido texto " + 100 = " concatenado com o conteúdo da variável Attack e seguido do manipulador de saída de dados endl que coloca a nova linha e obriga o objeto cout a escrever no ecrã.
+- Quanto c igual a 4 e Goldcoins maior ou igual a 1000, soma 500 valor do valor de Attack, subtrai 1000 valor do valor de Goldcoins, e coloca no ecrã o texto "Attack: " concatenado com o conteúdo da variável Attack menos 500 seguido texto " + 500 = " concatenado com o conteúdo da variável Attack e seguido do manipulador de saída de dados endl que coloca a nova linha e obriga o objeto cout a escrever no ecrã.
+- A instrução break permite sair de um ciclo mesmo que a condição ainda seja verdadeira. vai escrever uma mensagem no ecrã e executar a instrução break. Quanto c igual a 0, o que significa que o ciclo vai terminar.
+- Quanto c maior do que 4, coloca no ecrã o texto "There is no such option." seguido do manipulador de saída de dados endl que coloca a nova linha e obriga o objeto cout a escrever no ecrã.
+- Caso a condição for falsa, coloca no ecrã o texto "Not enough gold coins." seguido do manipulador de saída de dados endl que coloca a nova linha e obriga o objeto cout a escrever no ecrã.
 
 **Código:**
          
